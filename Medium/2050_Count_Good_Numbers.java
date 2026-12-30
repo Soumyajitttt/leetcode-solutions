@@ -53,7 +53,7 @@ class Solution {
         return (int)((findPow(4, odd) * findPow(5, even)) % MOD);
     }
 
-//binary exponent
+//binary exponentiation
     public long findPow(long a, long b) {
         if (b == 0) return 1;
 
